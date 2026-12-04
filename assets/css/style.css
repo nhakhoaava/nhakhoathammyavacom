@@ -77,19 +77,7 @@ body {
   color: #ffffff;
   text-shadow: none;
 }
-css
 
-.float-contact {
-  position: fixed;
-  bottom: 20px;
-  left: 20px;
-  z-index: 99999;
-}
-.chat-zalo, .chat-facebook, .call-hotline {
-  display: block;
-  margin-bottom: 6px;
-  line-height: 0;
-}
 a {
   color: #0070cd;
 }
@@ -2662,5 +2650,15 @@ li.open > a:focus {
     line-height: 55px;
   }
 }
-
+.float-contact {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99999;
+}
+.chat-zalo, .chat-facebook, .call-hotline {
+  display: block;
+  margin-bottom: 6px;
+  line-height: 0;
+}
 /*# sourceMappingURL=style.css.map */
